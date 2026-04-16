@@ -16,7 +16,11 @@ public class ClienteService {
         this.clienteRepository = clienteRepository;
     }
     //Retorna o recive la lista de todos los clientes
-    public List<Cliente> listarTodos(){
+    public List<Cliente> listarTodos() {
         return clienteRepository.findAll();
+    }
+       // Crear un cliente       // nombre de la clase
+        public Cliente crearCliente(Cliente cliente){
+        return clienteRepository.save(cliente);
     }
 }
